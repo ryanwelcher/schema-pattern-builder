@@ -9,7 +9,9 @@ const Header = ( { pattern, onClick } ) => {
 			{ pattern ? (
 				<>
 					<h1>
-						Schema Builder { `-> ${ pattern?.title?.rendered }` }
+						<Button
+							onClick={ () => onClick( null ) }>
+							Schema Builder </Button> { `-> ${ pattern?.title?.rendered }` }
 					</h1>
 					<Button
 						variant="secondary"

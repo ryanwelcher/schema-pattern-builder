@@ -15,10 +15,10 @@
 		"start": "wp-scripts start"
 	},
 	"devDependencies": {
-		"@wordpress/scripts": "^28.3.0"
+		"@wordpress/scripts": "^31.1.0"
 	},
 	"prettier": "@wordpress/prettier-config",
 	"dependencies": {
-		"@wordpress/dataviews": "^4.3.0"
+		"@wordpress/dataviews": "^11.0.0"
 	}
 }

@@ -14,4 +14,12 @@
 	.go-back {
 		margin-left: 16px;
 	}
+	h1 button{
+		color: #1d2327;
+		font-size: 1em;
+	}
+}
+
+#schema-pattern-builder button.components-button.is-compact{
+	opacity: unset;
 }
