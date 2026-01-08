@@ -133,7 +133,7 @@ class PatternBuilder {
 			'manage_options',
 			'schema-pattern-builder',
 			function () {
-				echo '<div id="schema-pattern-builder"></div>';
+				echo '<div id="schema-pattern-builder">Loading ...</div>';
 			}
 		);
 	}
@@ -144,6 +144,7 @@ class PatternBuilder {
 	 * @param string $hook_suffix The name of the screen.
 	 */
 	public function schema_admin_enqueue_assets( $hook_suffix ) {
+
 		// Load only on ?toplevel_page_schema-pattern-builder
 		if ( 'toplevel_page_schema-pattern-builder' !== $hook_suffix ) {
 			return;
@@ -357,6 +358,10 @@ class PatternBuilder {
 		}
 
 		foreach ( $pattern_list as $id => $pattern ) {
+
+			if( ! isset( $pattern['node'] ) ) {
+				continue;
+			}
 
 			// rdsf:Class types are going to be patterns
 			$type = $pattern['node']->{'@type'};
